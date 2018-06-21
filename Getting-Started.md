@@ -2,7 +2,7 @@ Minecraft Forge is required for Ms3 to run.  Besides the download link for Ms3 t
 
 Ms3 can be downloaded from www.minecraftforum.net.  The example scripts can be found there to and it is recommended to download them as well as many examples are given that are later referenced.  The Ms3 Jar file should be placed in the /mods folder in your .minecraft directory like any other Forge mod.  The example scripts will be placed in a special folder in a later step. 
 
-Jython is also required and can be download from [www.jython.org/downloads.html](Jython Download).  Be sure to download the version 2.7.0 standalone jar.  This jar will also be placed in the /mods folder. 
+Jython is also required and can be download from [here](www.jython.org/downloads.html).  Be sure to download the version 2.7.0 standalone jar.  This jar will also be placed in the /mods folder alongside Ms3. 
 
 Upon running Forge with Ms3 a folder will be generated in your .minecraft directory named "ms3" that will contain everything Ms3 will need.  Upon entering the ms3 folder you will find a folder called scripts.  This is where the example scripts should be place.  Unzip the example script archive with your software of choice of archiving software.  I recommend 7-Zip if you don't have any archiving software installed.  It can be downloaded from [7-Zip](www.7-zip.org).  Be sure to place the contents directly into the /scripts folder.  You can ignore the other files and folders in the /ms3 directory for now. 
 
