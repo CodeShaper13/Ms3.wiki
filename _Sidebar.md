@@ -1,1 +1,1 @@
-[Google](www.google.com)
+[Home](github.com/RangerPJ/Ms3/wiki)
