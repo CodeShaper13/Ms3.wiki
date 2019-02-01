@@ -1,1 +1,1 @@
-[Home](github.com/RangerPJ/Ms3/wiki)
+[Home](https://github.com/RangerPJ/Ms3/wiki)
