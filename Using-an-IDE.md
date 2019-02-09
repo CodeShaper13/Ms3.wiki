@@ -1,6 +1,6 @@
 All Python scripts that you will write while using Ms3 will be plain text files.  These can be created and edited with almost any plain text editor, such as Notepad or [Notepad++](https://notepad-plus-plus.org/).  While this is perfectly acceptable, some users may wish to harness the power of an IDE to assist with the writing of scripts.  Ms3 is only designed and tested to work with [Eclipse](https://www.eclipse.org/) and the [PyDev](http://www.pydev.org/) plugin, but other IDE's can be configured to work as well. 
 
-This page will not talk about setting up Eclipse and the PyDev plugin, there are numerous tutorials online about this. 
+This page will not talk about setting up Eclipse. Once Eclipse is installed you can install PyDev by following the instructions [here](http://www.pydev.org/manual_101_install.html).
 
 Once both are set up, open up Eclipse and select a new workspace.  This should be the ms3 folder in your `.minecraft` directory.  On my computer, the path is this, `C:\Users\codeshaper\AppData\Roaming\.minecraft\ms3`.  Once you have opened this new workspace, create a new PyDev Project.  The only field you need to change is the Project name at the top, set this to scripts.  Then click Finish.  On the Package Explorer on the right you will now see your scripts, including the examples folder, assuming you downloaded that. 
 
