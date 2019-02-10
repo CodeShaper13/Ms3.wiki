@@ -8,6 +8,7 @@
     * /script
   * [Using the Script Binder Object](https://github.com/RangerPJ/Ms3/wiki/)
   * [Configuring Ms3](https://github.com/RangerPJ/Ms3/wiki/)
+  * Entity Properties
  
 * Scripting API
   * [biomes](https://github.com/RangerPJ/Ms3/wiki/biomes)
