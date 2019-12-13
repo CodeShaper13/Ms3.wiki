@@ -2,7 +2,7 @@
 * [Getting Started](https://github.com/CodeShaper13/Ms3/wiki/Getting-Started)
   * [Using an IDE](https://github.com/CodeShaper13/Ms3/wiki/Using-an-IDE)
 
-* Documentation
+* Manual
   * Commands
     * /bindscript
     * /script
@@ -10,7 +10,7 @@
   * [Configuring Ms3](https://github.com/CodeShaper13/Ms3/wiki/)
   * Entity Properties
  
-* Scripting API
+* API Documentation
   * [biomes](https://github.com/CodeShaper13/Ms3/wiki/biomes)
   * [blockUtils](https://github.com/CodeShaper13/Ms3/wiki/blockUtils)
   * [blocks](https://github.com/CodeShaper13/Ms3/wiki/blocks)
