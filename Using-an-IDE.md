@@ -6,20 +6,20 @@ Once both are set up, open up Eclipse and select a new workspace.  This should b
 
 If you open up `helloWorld.py` you will see the first line, the import statement, is underlined in red.  This is because PyDev doesn't know where to look for the Ms3 API.  We will fix that.  Right click on the project folder at the top of the Package Exploder tab and select Properties.  On the list on the left, select PyDev- PYTHONPATH.  Click on the External Libraries tab and then using the button on the right, Add Source Folder, we will add the API folder.  Navigate to the `\ms3` folder in you `.minecraft` directory and select the folder starting with `api-`.  If you have had multiple versions of Ms3, there may be multiple api folder.  Select the most recent version.  See **this** page on updating Ms3 for more on why there may be multiple folder.  Once the api folder is selected, click OK and then Apply and Close.  The error should be fixed. 
 
-While learning the Ms3 API, it can be helpful to use auto complete.  But Python is a dynamically typed language, so PyDev doesn't know what type variables are and can have trouble giving you auto complete options.  We can help PyDev out by telling it the type of your variable using special lines of code. 
+While learning the Ms3 API, it can be helpful to use auto complete.  Python is a dynamically typed language, meaning your IDE doesn't know what type variables are.  This means your IDE will have trouble giving you auto complete options.  We can help PyDev out by telling it the type of your variable by using special lines of code. 
 
-Looking at the first line in the execute function of `helloWorld.py`, you will see the lines, 
+If Looking at the first line in the execute function of `helloWorld.py`, you will see the lines, 
 ```
 assert isinstance(world, ms3.world.World)
 assert isinstance(sender, ms3.executor.Executor)
 ```
-We will examine the first, but both the principles are the same for both. 
+We will examine the first, but the principles are the same for both. 
 
-This line tells PyDev that the local variable or function parameter, world, is of type `ms3.world.World` (this is a class).  If you go further down the method and type `world`. You will be prompted with a box showing several functions that the world instance has.  Strangely enough, this assert line can be anywhere in the scope, before or after, for it to work.  The advantage of this method, compared to the next one, is the assert lines will report the error in the event of a variable not being the right type, instead of getting an error later down the line. 
+This line tells PyDev that the local variable, or function parameter, world, is of type `ms3.world.World` (this is a class).  If you go further down the method and type `world.` You will be prompted with a box showing several functions that an instance of type `world` will have.  Strangely enough, this assert line can be anywhere in the scope, before or after, for it to work.  The advantage of this method, compared to the next one, is the assert lines will report the error in the event of a variable not being the right type, instead of getting an error later down the road.  The downside is if the variable is None, the assertion will fail, resulting in a `AssertionError` exception thrown.  Imagine a situation where a function returns a value, like the `getHeldStack()` from the `player` class, where this value could be an instance of `itemStack`, or it could be null.  Following this call with a assertion would cause an exception if the Player isn't holding an item.  This is hardly a desired effect. The next option for type hinting address this problem.
 
-Another method supported by PyDev is using the Sphinx and EpyDoc format.  We can change the two assert statements to, 
+PyDev also supports the Sphinx and EpyDoc format.  We can change the two assert statements to, 
 ```
 ':type world: ms3.world.World'
 ':type sender: ms3.executor.Executor'
 ```
-And get the same effect.  See [this](http://www.pydev.org/manual_adv_type_hints.html) page for complete examples on type hinting in PyDev. 
+And get the same effect by using Epydoc.  See [this](http://www.pydev.org/manual_adv_type_hints.html) page for complete examples on type hinting in PyDev. 
