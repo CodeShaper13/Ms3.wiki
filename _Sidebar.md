@@ -1,5 +1,5 @@
 * [Home](https://github.com/CodeShaper13/Ms3/wiki)
-* [Getting Started](https://github.com/CodeShaper13/Ms3/wiki/Getting-Started)
+* [Installing Ms3](https://github.com/CodeShaper13/Ms3/wiki/Installing-Ms3)
   * [Using an IDE](https://github.com/CodeShaper13/Ms3/wiki/Using-an-IDE)
 
 * Manual
