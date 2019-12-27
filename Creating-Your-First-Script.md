@@ -1,0 +1,3 @@
+Once you have installed Ms3 it's time to write your first script.  We are going to create a Hello World program that prints out a friendly message to the player.  Going forward, I will assume you are NOT using an IDE, an instead a plain text editor, like Notepad.  If you are using an IDE, the steps will be slightly different, but if you are framiliar with your IDE, you should 
+
+Scripts are simply Python files saved with the `.py` extension.  These must be located in the `/scripts` folder, or a sub folder.
